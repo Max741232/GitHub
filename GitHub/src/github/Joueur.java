@@ -5,9 +5,10 @@
 package github;
 
 /**
- *
+ * Représente un joueur.
  * @author Max
  */
 public class Joueur {
     private String nom;
 }
+
