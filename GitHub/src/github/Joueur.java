@@ -10,9 +10,11 @@ package github;
  */
 public class Joueur {
     private String nom;
+    private int score;
 
     public Joueur(String nom) {
         this.nom = nom;
+        this.score = 0;
     }
 
     public String getNom() {
@@ -22,6 +24,21 @@ public class Joueur {
     public void setNom(String nom) {
         this.nom = nom;
     }
+
+    public int getScore() {
+        return score;
+    }
+
+    /** Ajoute des points au score du joueur. */
+    public void ajouterPoints(int points) {
+        this.score += points;
+    }
+
+    /** Affiche le nom et le score du joueur. */
+    public void afficher() {
+        System.out.println(nom + " : " + score + " point(s)");
+    }
 }
+
 
 
